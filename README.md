@@ -1,7 +1,7 @@
 <!------------TÍTULO-------------->
 
   <a href="https://www.daniloalvarado.com/">
-    <img src="https://ala-barrio.vercel.app/api/danilo-portfolio-likes?format=svg&scale=1.25" alt="Me gusta del portafolio" />
+    <img src="https://ala-barrio.vercel.app/api/danilo-portfolio-likes?format=svg&scale=.70" alt="Me gusta del portafolio" />
   </a>
 
 <h1 align="center"> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
