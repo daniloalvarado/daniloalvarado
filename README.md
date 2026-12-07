@@ -1,6 +1,10 @@
 <!------------TÍTULO-------------->
 
-[![Profile Views](https://komarev.com/ghpvc/?username=daniloalvarado&color=cf611a&style=for-the-badge&label=VISITAS)](https://github.com/daniloalvarado)
+<p align="center">
+  <a href="https://www.daniloalvarado.com/">
+    <img src="https://ala-barrio.vercel.app/api/danilo-portfolio-likes?format=svg&scale=1.35" alt="Me gusta del portafolio" />
+  </a>
+</p>
 
 <h1 align="center"> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
 HOLA, SOY DANILO ALVARADO <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1> 
